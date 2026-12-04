@@ -86,7 +86,7 @@ Built following the SDLC: requirements → UI/UX and database design → develop
 
 ## 🗄️ Database
 
-The full schema is in [`database/schema.sql`](database/schema.sql). It contains four tables:
+The full schema is in [`schema.sql`](schema.sql). It contains four tables:
 
 | Table | Purpose |
 | --- | --- |
@@ -113,17 +113,17 @@ Relationships: `activities.user_id → users.id`, `fitness_goals.user_id → use
 1. Clone the repository:
 
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/MyoKoKoAung159/Fitness-Tracker-App.git
    cd <repository-folder>
    ```
 
 2. Create the database:
 
    ```bash
-   mysql -u root -p < database/schema.sql
+   mysql -u root -p < schema.sql
    ```
 
-   Or import `database/schema.sql` using MySQL Workbench / phpMyAdmin.
+   Or import `schema.sql` using MySQL Workbench / phpMyAdmin.
 
 3. Update the database connection settings in the app to point to your MySQL server (host, database name, username, and password). Do not commit real credentials.
 
