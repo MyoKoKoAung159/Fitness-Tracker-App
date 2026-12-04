@@ -1,0 +1,100 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".CreateGoalActivity">
+
+    <ImageView
+        android:id="@+id/header_image_view"
+        android:layout_width="match_parent"
+        android:layout_height="236dp"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/profile" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/form_background"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Fitness Goal"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Target Value"
+            android:labelFor="@+id/goal_target_value_edit_text"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/goal_target_value_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., 2000"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Target Unit"
+            android:labelFor="@+id/goal_target_unit_edit_text"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/goal_target_unit_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., calories"
+            android:inputType="text"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Date (yyyy-MM-dd)"
+            android:labelFor="@+id/goal_start_date_edit_text"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/goal_start_date_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., 2025-01-15"
+            android:inputType="date"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="End Date (yyyy-MM-dd)"
+            android:labelFor="@+id/goal_end_date_edit_text"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/goal_end_date_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., 2025-01-31"
+            android:inputType="date"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/save_goal_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Goal" />
+
+    </LinearLayout>
+
+</LinearLayout>
