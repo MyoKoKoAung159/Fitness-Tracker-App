@@ -114,7 +114,7 @@ Relationships: `activities.user_id → users.id`, `fitness_goals.user_id → use
 
    ```bash
    git clone https://github.com/MyoKoKoAung159/Fitness-Tracker-App.git
-   cd <repository-folder>
+   cd Fitness-Tracker-App
    ```
 
 2. Create the database:
